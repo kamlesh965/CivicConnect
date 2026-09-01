@@ -1,0 +1,426 @@
+/* =========================================
+   CIVICCONNECT NAVBAR
+   ========================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 6%;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  border-bottom: 1px solid #e2e8f0;
+
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   CIVICCONNECT LOGO
+   ========================================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  color: #172554;
+
+  font-size: 22px;
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+
+
+/* Logo small icon */
+
+.logo::before {
+  content: "CC";
+
+  width: 42px;
+  height: 42px;
+
+  margin-right: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #14b8a6
+  );
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  box-shadow:
+    0 6px 16px rgba(37, 99, 235, 0.20);
+}
+
+
+/* =========================================
+   NAVIGATION LINKS
+   Home / About / Contact / My Messages
+   ========================================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  margin-left: auto;
+  margin-right: 25px;
+}
+
+
+.nav-links button {
+  position: relative;
+
+  border: none;
+
+  background: transparent;
+
+  color: #475569;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  padding: 10px 14px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+/* Hover */
+
+.nav-links button:hover {
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  transform: translateY(-1px);
+}
+
+
+/* Small underline animation */
+
+.nav-links button::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 4px;
+
+  width: 0;
+  height: 2px;
+
+  background: #2563eb;
+
+  border-radius: 5px;
+
+  transform: translateX(-50%);
+
+  transition: width 0.25s ease;
+}
+
+
+.nav-links button:hover::after {
+  width: 22px;
+}
+
+
+/* =========================================
+   NAV ACTIONS
+   ========================================= */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+}
+
+
+/* =========================================
+   LOGIN / SIGNUP / ADMIN LOGIN
+   ========================================= */
+
+.nav-login-btn {
+  border: 1px solid #cbd5e1;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  padding: 10px 17px;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+
+  white-space: nowrap;
+}
+
+
+/* Hover */
+
+.nav-login-btn:hover {
+  background: #f8fafc;
+
+  border-color: #94a3b8;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 5px 12px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================
+   LOGIN BUTTON
+   First button in actions
+   ========================================= */
+
+.nav-actions .nav-login-btn:first-child {
+  color: #1d4ed8;
+
+  border-color: #bfdbfe;
+
+  background: #ffffff;
+}
+
+
+.nav-actions .nav-login-btn:first-child:hover {
+  background: #eff6ff;
+
+  border-color: #60a5fa;
+}
+
+
+/* =========================================
+   SIGNUP BUTTON
+   ========================================= */
+
+.nav-actions .nav-login-btn:nth-child(2) {
+  background: #2563eb;
+
+  color: #ffffff;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 5px 14px rgba(37, 99, 235, 0.18);
+}
+
+
+.nav-actions .nav-login-btn:nth-child(2):hover {
+  background: #1d4ed8;
+
+  border-color: #1d4ed8;
+
+  box-shadow:
+    0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+
+/* =========================================
+   ADMIN LOGIN
+   ========================================= */
+
+/*
+   Jab Admin Login akela/last button ho
+   to thoda different professional look.
+*/
+
+.nav-actions .nav-login-btn:last-child {
+  color: #334155;
+
+  background: #f8fafc;
+
+  border-color: #cbd5e1;
+}
+
+
+.nav-actions .nav-login-btn:last-child:hover {
+  background: #172554;
+
+  color: #ffffff;
+
+  border-color: #172554;
+}
+
+
+/* =========================================
+   LOGGED-IN STATE
+   ========================================= */
+
+
+  /* My Messages */
+
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+   ========================================= */
+
+@media (max-width: 1000px) {
+
+  .navbar {
+    padding: 0 3%;
+  }
+
+  .nav-links {
+    margin-right: 12px;
+  }
+
+  .nav-links button {
+    padding: 9px 10px;
+
+    font-size: 14px;
+  }
+
+  .nav-login-btn {
+    padding: 9px 12px;
+
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+   ========================================= */
+
+@media (max-width: 750px) {
+
+  .navbar {
+    min-height: auto;
+
+    padding: 14px 20px;
+
+    flex-wrap: wrap;
+  }
+
+
+  .logo {
+    font-size: 19px;
+  }
+
+
+  .logo::before {
+    width: 36px;
+    height: 36px;
+
+    border-radius: 10px;
+
+    font-size: 12px;
+  }
+
+
+  .nav-links {
+    width: 100%;
+
+    order: 3;
+
+    justify-content: center;
+
+    margin: 12px 0 0;
+
+    flex-wrap: wrap;
+  }
+
+
+  .nav-actions {
+    margin-left: auto;
+
+    gap: 5px;
+  }
+
+
+  .nav-login-btn {
+    padding: 8px 11px;
+
+    font-size: 12px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 12px 14px;
+  }
+
+
+  .logo {
+    font-size: 17px;
+  }
+
+
+  .logo::before {
+    width: 34px;
+    height: 34px;
+
+    margin-right: 7px;
+  }
+
+
+  .nav-actions {
+    gap: 4px;
+  }
+
+
+  .nav-login-btn {
+    padding: 7px 9px;
+
+    font-size: 11px;
+  }
+
+
+  .nav-links button {
+    padding: 8px 9px;
+
+    font-size: 13px;
+  }
+
+}

@@ -1,0 +1,157 @@
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-page {
+  min-height: calc(100vh - 72px);
+  background: #f8fafc;
+}
+
+
+/* =========================
+   ABOUT HERO
+========================= */
+
+.about-hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    #eff6ff,
+    #ffffff
+  );
+}
+
+.about-hero h1 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.about-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* =========================
+   ABOUT CONTENT
+========================= */
+
+.about-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 70px 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-card {
+  padding: 35px 28px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.12);
+}
+
+.about-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #dbeafe;
+  font-size: 32px;
+}
+
+.about-card h2 {
+  margin-bottom: 15px;
+  color: #1e3a8a;
+  font-size: 23px;
+}
+
+.about-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   HOW CIVICCONNECT HELPS
+========================= */
+
+.about-help {
+  padding: 70px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.about-help h2 {
+  margin-bottom: 18px;
+  color: #1e3a8a;
+  font-size: 34px;
+}
+
+.about-help p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+  .about-content {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+  }
+
+  .about-hero h1 {
+    font-size: 38px;
+  }
+
+  .about-hero p {
+    font-size: 15px;
+  }
+
+  .about-help h2 {
+    font-size: 28px;
+  }
+}
+
+
+@media (max-width: 500px) {
+
+  .about-hero {
+    padding: 60px 20px;
+  }
+
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-content {
+    padding: 50px 20px;
+  }
+}
